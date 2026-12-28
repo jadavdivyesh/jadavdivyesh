@@ -36,6 +36,8 @@
 </p>
 <p align="center"><b>Excel · Power BI · SQL · Pandas · NumPy · Matplotlib · Jupyter</b></p>
 
+<!-- ➕ NAYI CHEEZEIN YAHAN ADD KARO -->
+
 ## 📈 Consistency
 
 <p align="center">
