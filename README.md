@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./assets/photo.png" width="220" alt="Divyesh Jadav"/>
+  <img src="./photo.png" width="220" alt="Divyesh Jadav"/>
 </p>
 
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Divyesh Jadav: Data Analyst, Data Science, AI/ML. Open to internships and freelance."/>
+  <img src="./hero.svg" width="100%" alt="Divyesh Jadav: Data Analyst, Data Science, AI/ML. Open to internships and freelance."/>
 </p>
 
 <p align="center">
@@ -13,22 +13,22 @@
 </p>
 
 <p align="center">
-  <img src="./assets/pipeline.svg" width="100%" alt="Collect, clean, analyze, visualize, decide"/>
+  <img src="./pipeline.svg" width="100%" alt="Collect, clean, analyze, visualize, decide"/>
 </p>
 
 ## 🚀 Selected Work
 
 <p align="center">
-  <a href="https://github.com/jadavdivyesh/marketmind-AI"><img src="./assets/marketmind.svg" width="49%" alt="MarketMind AI"/></a>
-  <a href="https://github.com/jadavdivyesh/Myntra_Sales_Dashboard"><img src="./assets/myntra.svg" width="49%" alt="Myntra Sales Dashboard"/></a>
+  <a href="https://github.com/jadavdivyesh/marketmind-AI"><img src="./marketmind.svg" width="49%" alt="MarketMind AI"/></a>
+  <a href="https://github.com/jadavdivyesh/Myntra_Sales_Dashboard"><img src="./myntra.svg" width="49%" alt="Myntra Sales Dashboard"/></a>
 </p>
 <p align="center">
-  <a href="https://github.com/jadavdivyesh/HDFC_Dashboard"><img src="./assets/hdfc.svg" width="49%" alt="HDFC Dashboard"/></a>
-  <a href="https://github.com/jadavdivyesh/Accenture_Dashboard"><img src="./assets/accenture.svg" width="49%" alt="Accenture Dashboard"/></a>
+  <a href="https://github.com/jadavdivyesh/HDFC_Dashboard"><img src="./hdfc.svg" width="49%" alt="HDFC Dashboard"/></a>
+  <a href="https://github.com/jadavdivyesh/Accenture_Dashboard"><img src="./accenture.svg" width="49%" alt="Accenture Dashboard"/></a>
 </p>
 <p align="center">
-  <a href="https://github.com/jadavdivyesh/Asianpaints_Dashboard"><img src="./assets/asianpaints.svg" width="49%" alt="Asian Paints Dashboard"/></a>
-  <a href="https://github.com/jadavdivyesh/Student_Performance_Dashboard"><img src="./assets/student.svg" width="49%" alt="Student Performance Dashboard"/></a>
+  <a href="https://github.com/jadavdivyesh/Asianpaints_Dashboard"><img src="./asianpaints.svg" width="49%" alt="Asian Paints Dashboard"/></a>
+  <a href="https://github.com/jadavdivyesh/Student_Performance_Dashboard"><img src="./student.svg" width="49%" alt="Student Performance Dashboard"/></a>
 </p>
 
 <p align="center"><a href="https://github.com/jadavdivyesh?tab=repositories">See all repositories →</a></p>
